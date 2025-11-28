@@ -3,18 +3,18 @@ import { Rocket, Check } from 'lucide-react';
 
 export default function Investment() {
     const features = [
-        { name: 'CAPTAÇÃO DE VÍDEO', price: 'R$ 2.500' },
-        { name: 'EDIÇÃO DE VÍDEO', price: 'R$ 2.500' },
-        { name: 'GERENCIAMENTO DE PERFIL NO INSTAGRAM', price: 'R$ 1.500' },
-        { name: 'CRIATIVO ESTÁTICO', price: 'R$ 500' },
-        { name: 'AUTOMAÇÕES', price: 'R$ 2.500' },
-        { name: '3 LANDING PAGE', price: 'R$ 1.500' },
-        { name: '1 SITE INSTITUCIONAL', price: 'R$ 2.500' },
-        { name: 'TRÁFEGO META ADS', price: 'R$ 1.000' },
-        { name: 'TRÁFEGO GOOGLE ADS', price: 'R$ 1.000' },
-        { name: 'GOOGLE MEU NEGÓCIO', price: 'R$ 500' },
-        { name: 'TRAQUEAMENTO', price: 'R$ 1.000' },
-        { name: 'DASHBOARD DE MÉTRICAS', price: 'R$ 1.000' },
+        { name: 'CAPTAÇÃO DE VÍDEO' },
+        { name: 'EDIÇÃO DE VÍDEO' },
+        { name: 'GERENCIAMENTO DE PERFIL NO INSTAGRAM' },
+        { name: 'CRIATIVO ESTÁTICO' },
+        { name: 'AUTOMAÇÕES' },
+        { name: '3 LANDING PAGE' },
+        { name: '1 SITE INSTITUCIONAL' },
+        { name: 'TRÁFEGO META ADS' },
+        { name: 'TRÁFEGO GOOGLE ADS' },
+        { name: 'GOOGLE MEU NEGÓCIO' },
+        { name: 'TRAQUEAMENTO' },
+        { name: 'DASHBOARD DE MÉTRICAS' },
     ];
 
     return (
@@ -62,7 +62,6 @@ export default function Investment() {
                                     </div>
                                     <span className="text-white/80 text-sm font-medium tracking-wide">{feature.name}</span>
                                 </div>
-                                <span className="text-cyan-neon/80 font-mono text-xs tracking-wider">{feature.price}</span>
                             </motion.div>
                         ))}
                     </div>
@@ -120,7 +119,7 @@ export default function Investment() {
                                         <div className="flex items-baseline gap-1 mb-2">
                                             <span className="text-lg text-cyan-neon/40 font-light">R$</span>
                                             <span className="text-4xl md:text-5xl font-light text-white tracking-tight">
-                                                14.000
+                                                15.000
                                             </span>
                                         </div>
 
@@ -133,7 +132,7 @@ export default function Investment() {
                                                 Economia Anual
                                             </p>
                                             <p className="text-sm font-medium text-cyan-neon tracking-wide">
-                                                R$ 48.000
+                                                R$ 36.000
                                             </p>
                                         </div>
                                     </div>
